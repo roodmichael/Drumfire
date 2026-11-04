@@ -123,7 +123,7 @@
       "overall_rating": 7,
       "tasting_notes_free": "Pourover. Same dry and wet aromas and same flavors as roast 001 (8/10) except a little baked flavor. Sweetness lower (3 vs 4), finish shorter. Overall 7/10. Rest ~5 days (roasted 2026-10-30; rest_hours approximate).",
       "hypothesis_result": "PARTIALLY CONFIRMED. The repeat held weight loss (12.6% vs 12.9%), medium-light level and the clean, smoke-free profile, with the same acidity profile and body as roast 001. But it cupped 7/10 vs 8/10: slightly baked, lower sweetness (3 vs 4) and a shorter finish. The likely cause is the slower roast: the roaster cooled below the 215C charge, so cinnamon came at 12:00 vs 10:00, first crack at 15:30 vs 14:00, and total time 19:30 vs 17:30. Longer time at similar weight loss reads as a mild bake.",
-      "next_adjustment": ""
+      "next_adjustment": "For a back-to-back second batch, bring the roaster to 215C before starting (it cooled below 215C before the charge in roast 002, which ran ~2 min slow: cinnamon 12:00 vs 10:00, total 19:30 vs 17:30, and cupped slightly baked, 7/10 vs 8/10). Everything else as roast 001: ~235g, lid closed then opened at FC end, 225C at full yellow or 12:00 left, 235C at cinnamon or 9:00 left (19 min countdown), no reduction at FC onset, drop 90s after FC end. Target total ~17:30 and a repeat of the 8/10 cup. Log the roaster display temperature at the charge."
     }
   ]
 }

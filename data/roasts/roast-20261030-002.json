@@ -1,7 +1,7 @@
 {
   "id": "roast-20261030-002",
   "date": "2026-10-30",
-  "status": "roasted",
+  "status": "cupped",
   "bean_id": "bean-005",
   "bean_snapshot": {
     "id": "bean-005",
@@ -90,5 +90,35 @@
     "roast_level_achieved": "medium-light",
     "aroma_cooled": ""
   },
-  "cuppings": []
+  "cuppings": [
+    {
+      "cupping_date": "2026-11-04",
+      "rest_hours": 120,
+      "brew_method": "pourover",
+      "aroma_dry": "",
+      "aroma_wet": "",
+      "acidity": {
+        "rating": null,
+        "notes": ""
+      },
+      "sweetness": {
+        "rating": null,
+        "notes": "lower than roast 001 (4)"
+      },
+      "body": {
+        "rating": null,
+        "notes": ""
+      },
+      "finish_length": "short",
+      "finish_quality": "shorter than roast 001 (medium)",
+      "flavor_descriptors": [],
+      "defect_flags": [
+        "baked"
+      ],
+      "overall_rating": 7,
+      "tasting_notes_free": "Pourover. Slightly baked. Sweetness lower and finish shorter than roast 001 (8/10). Rest ~5 days (roasted 2026-10-30; rest_hours approximate). Acidity, body, aromas, flavors not yet given.",
+      "hypothesis_result": "",
+      "next_adjustment": ""
+    }
+  ]
 }

@@ -97,5 +97,36 @@
     "roast_level_achieved": "medium-light",
     "aroma_cooled": ""
   },
-  "cuppings": []
+  "cuppings": [
+    {
+      "cupping_date": "2026-11-04",
+      "rest_hours": 120,
+      "brew_method": "pourover",
+      "aroma_dry": "chocolate, nutty, bright/acidic",
+      "aroma_wet": "",
+      "acidity": {
+        "rating": null,
+        "notes": ""
+      },
+      "sweetness": {
+        "rating": null,
+        "notes": ""
+      },
+      "body": {
+        "rating": null,
+        "notes": ""
+      },
+      "finish_length": "",
+      "finish_quality": "",
+      "flavor_descriptors": [
+        "chocolate",
+        "nutty"
+      ],
+      "defect_flags": [],
+      "overall_rating": null,
+      "tasting_notes_free": "Pourover. Dry aroma chocolate, nutty, bright/acidic (cupping in progress). Rest ~5 days (roasted 2026-10-30; rest_hours approximate).",
+      "hypothesis_result": "",
+      "next_adjustment": ""
+    }
+  ]
 }

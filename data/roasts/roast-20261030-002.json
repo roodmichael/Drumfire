@@ -95,29 +95,34 @@
       "cupping_date": "2026-11-04",
       "rest_hours": 120,
       "brew_method": "pourover",
-      "aroma_dry": "",
-      "aroma_wet": "",
+      "aroma_dry": "chocolate, nutty, bright/acidic (same as roast 001)",
+      "aroma_wet": "roasty (not smoky), pretty clean, not much there (same as roast 001)",
       "acidity": {
-        "rating": null,
+        "rating": 3,
         "notes": ""
       },
       "sweetness": {
-        "rating": null,
+        "rating": 3,
         "notes": "lower than roast 001 (4)"
       },
       "body": {
-        "rating": null,
+        "rating": 4,
         "notes": ""
       },
       "finish_length": "short",
       "finish_quality": "shorter than roast 001 (medium)",
-      "flavor_descriptors": [],
+      "flavor_descriptors": [
+        "chocolate",
+        "nutty",
+        "smooth",
+        "slightly baked"
+      ],
       "defect_flags": [
         "baked"
       ],
       "overall_rating": 7,
-      "tasting_notes_free": "Pourover. Slightly baked. Sweetness lower and finish shorter than roast 001 (8/10). Rest ~5 days (roasted 2026-10-30; rest_hours approximate). Acidity, body, aromas, flavors not yet given.",
-      "hypothesis_result": "",
+      "tasting_notes_free": "Pourover. Same dry and wet aromas and same flavors as roast 001 (8/10) except a little baked flavor. Sweetness lower (3 vs 4), finish shorter. Overall 7/10. Rest ~5 days (roasted 2026-10-30; rest_hours approximate).",
+      "hypothesis_result": "PARTIALLY CONFIRMED. The repeat held weight loss (12.6% vs 12.9%), medium-light level and the clean, smoke-free profile, with the same acidity profile and body as roast 001. But it cupped 7/10 vs 8/10: slightly baked, lower sweetness (3 vs 4) and a shorter finish. The likely cause is the slower roast: the roaster cooled below the 215C charge, so cinnamon came at 12:00 vs 10:00, first crack at 15:30 vs 14:00, and total time 19:30 vs 17:30. Longer time at similar weight loss reads as a mild bake.",
       "next_adjustment": ""
     }
   ]

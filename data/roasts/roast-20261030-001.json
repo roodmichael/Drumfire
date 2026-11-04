@@ -1,7 +1,7 @@
 {
   "id": "roast-20261030-001",
   "date": "2026-10-30",
-  "status": "roasted",
+  "status": "cupped",
   "bean_id": "bean-005",
   "bean_snapshot": {
     "id": "bean-005",
@@ -105,27 +105,28 @@
       "aroma_dry": "chocolate, nutty, bright/acidic",
       "aroma_wet": "roasty (not smoky); pretty clean, not much there",
       "acidity": {
-        "rating": null,
-        "notes": ""
+        "rating": 2,
+        "notes": "low; dry aroma read bright but the cup acidity was soft"
       },
       "sweetness": {
-        "rating": null,
+        "rating": 4,
         "notes": ""
       },
       "body": {
-        "rating": null,
+        "rating": 4,
         "notes": ""
       },
-      "finish_length": "",
-      "finish_quality": "",
+      "finish_length": "medium",
+      "finish_quality": "high quality",
       "flavor_descriptors": [
         "chocolate",
-        "nutty"
+        "nutty",
+        "smooth"
       ],
       "defect_flags": [],
-      "overall_rating": null,
-      "tasting_notes_free": "Pourover. Dry aroma chocolate, nutty, bright/acidic (cupping in progress). Rest ~5 days (roasted 2026-10-30; rest_hours approximate).",
-      "hypothesis_result": "",
+      "overall_rating": 8,
+      "tasting_notes_free": "Pourover. Dry aroma chocolate, nutty, bright/acidic. Wet aroma roasty (not smoky), pretty clean, not much there. Cup: really smooth; very good cafe coffee. Acidity low, sweetness and body high, no defects. Rest ~5 days (roasted 2026-10-30; rest_hours approximate).",
+      "hypothesis_result": "CONFIRMED. A cooled CB-101 with the lid closed through first crack, opened at FC end, and a 90s drop gave a medium-light roast (12.9% loss, 17:30, DTR 0.086) that cupped smooth, sweet and full-bodied with no smoke, no scorch and no defects, 8/10. The low DTR did not cause grassy or underdeveloped notes (unlike La Laja roast 001 at 5/10). Acidity (2) was lower than the bright dry aroma suggested.",
       "next_adjustment": ""
     }
   ]

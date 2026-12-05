@@ -44,7 +44,7 @@
     "initial_temp_c": 215,
     "initial_airflow": null,
     "initial_drum_speed": null,
-    "ambient_temp_f": null,
+    "ambient_temp_f": 68,
     "humidity_notes": ""
   },
   "adjustments": [],
@@ -66,7 +66,7 @@
     "color_at_yellowing": "",
     "color_at_drop": "",
     "crack_character": "",
-    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed. Back-to-back roast right after roast-20261205-001: log roaster display temp at charge."
+    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed. Back-to-back roast right after roast-20261205-001: log roaster display temp at charge. | Roast started (user reported 'Start'); charge display temp not stated."
   },
   "post_roast": {
     "roasted_weight_g": null,

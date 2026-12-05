@@ -1,0 +1,79 @@
+{
+  "id": "roast-20261205-002",
+  "date": "2026-12-05",
+  "status": "in_progress",
+  "bean_id": "bean-002",
+  "bean_snapshot": {
+    "id": "bean-002",
+    "name": "Durato Bombe",
+    "origin_country": "Ethiopia",
+    "origin_region": "Sidamo",
+    "farm_producer": "",
+    "variety": "Heirloom",
+    "altitude_masl": 2100,
+    "processing": "natural",
+    "supplier": "Coffee Bean Corral",
+    "lot_number": "",
+    "harvest_year": 2026,
+    "purchase_date": "2026-09-01",
+    "notes": "Altitude range 2050–2150 masl"
+  },
+  "roaster_id": "roaster-001",
+  "roaster_snapshot": {
+    "id": "roaster-001",
+    "name": "GeneCafe CB-101",
+    "manufacturer": "GeneCafe",
+    "model": "CB-101",
+    "type": "drum",
+    "capacity_min_g": null,
+    "capacity_max_g": 250,
+    "controls": {
+      "temperature": true,
+      "airflow": false,
+      "drum_speed": false,
+      "timer": true
+    },
+    "temperature_display": "air temperature, not bean temp",
+    "notes": ""
+  },
+  "intent": "medium-light roast - repeat of roast-20261205-001 on Durato Bombe, same schedule, to check repeatability and the 120s development window",
+  "previous_roast_id": "roast-20261205-001",
+  "variable_changed": "None intended (repeat, same schedule). Batch 246.3g vs 221.45g (near the CB-101's 250g rating). Back-to-back batch: bring the roaster to 215C before charging; drop on the timer at FC end + 120s (the previous roast dropped at +90s).",
+  "hypothesis": "Repeating the schedule (215C charge, 225C at 7:00, 235C at 10:00, no reduction at FC onset, lid closed then opened at FC end, drop 120s after FC end) on a larger 246.3g batch gives a roast near medium-light with ~13% weight loss and a DTR near 0.11, with the astringency easing versus the 90s drop.",
+  "settings": {
+    "initial_temp_c": 215,
+    "initial_airflow": null,
+    "initial_drum_speed": null,
+    "ambient_temp_f": null,
+    "humidity_notes": ""
+  },
+  "adjustments": [],
+  "green_weight_g": 246.3,
+  "timeline": {
+    "yellowing_s": null,
+    "first_crack_onset_s": null,
+    "first_crack_end_s": null,
+    "second_crack_onset_s": null,
+    "drop_s": null,
+    "total_time_s": null,
+    "development_time_s": null,
+    "development_time_ratio": null
+  },
+  "sensory": {
+    "aroma_drying": "",
+    "aroma_maillard": "",
+    "aroma_development": "",
+    "color_at_yellowing": "",
+    "color_at_drop": "",
+    "crack_character": "",
+    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed. Back-to-back roast right after roast-20261205-001: log roaster display temp at charge."
+  },
+  "post_roast": {
+    "roasted_weight_g": null,
+    "weight_loss_pct": null,
+    "target_roast_level": "medium-light",
+    "roast_level_achieved": "",
+    "aroma_cooled": ""
+  },
+  "cuppings": []
+}

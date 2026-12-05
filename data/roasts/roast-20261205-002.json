@@ -60,10 +60,10 @@
     "development_time_ratio": null
   },
   "sensory": {
-    "aroma_drying": "",
+    "aroma_drying": "wet bread smell at 5:48 elapsed (13.2 left)",
     "aroma_maillard": "",
     "aroma_development": "",
-    "color_at_yellowing": "",
+    "color_at_yellowing": "peanut color at 5:48 elapsed (13.2 left)",
     "color_at_drop": "",
     "crack_character": "",
     "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed. Back-to-back roast right after roast-20261205-001: log roaster display temp at charge. | Roast started (user reported 'Start'); charged at 215C display (confirmed by user)."

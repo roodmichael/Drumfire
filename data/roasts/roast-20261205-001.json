@@ -66,7 +66,7 @@
     "color_at_yellowing": "",
     "color_at_drop": "",
     "crack_character": "",
-    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed (user's intended setup; 'open' was a mis-selected default). Charge only at 215C display; log roaster display temp and ambient temp at charge. | Drop plan: 120s after FC end (not 150s). | Preheat stopped at 8:30 with the display at 210C (5C below the 215C charge target); charge temperature to be confirmed."
+    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed (user's intended setup; 'open' was a mis-selected default). Charge only at 215C display; log roaster display temp and ambient temp at charge. | Drop plan: 120s after FC end (not 150s). | Preheat stopped at 8:30 with the display at 210C (5C below the 215C charge target); charge temperature to be confirmed. | Roast running at 1:30 elapsed (17.5 left) at first report; charge temp not stated (preheat ended at 210C display)."
   },
   "post_roast": {
     "roasted_weight_g": null,

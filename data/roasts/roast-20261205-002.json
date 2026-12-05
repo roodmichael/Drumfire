@@ -79,16 +79,16 @@
     "aroma_maillard": "nutty smell at 7:00 (12:00 left); caramelizing smell at 10:00 (9:00 left)",
     "aroma_development": "just started to smoke a bit at drop",
     "color_at_yellowing": "peanut color at 5:48 elapsed (13.2 left); full yellow at 7:00 (12:00 left); light cinnamon at 10:00 (9:00 left)",
-    "color_at_drop": "",
+    "color_at_drop": "medium",
     "crack_character": "FC end at 2.5 left (16:30 elapsed); earlier 3.5 reading was corrected by user; onset not reliably reported",
     "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed. Back-to-back roast right after roast-20261205-001: log roaster display temp at charge. | Roast started (user reported 'Start'); charged at 215C display (confirmed by user). | Dropped at 1:00 left (18:00 elapsed), 90s after FC end (corrected end at 2.5 left); 30s short of the planned 120s because it just started to smoke."
   },
   "post_roast": {
-    "roasted_weight_g": null,
-    "weight_loss_pct": null,
+    "roasted_weight_g": 207.9,
+    "weight_loss_pct": 15.6,
     "target_roast_level": "medium-light",
-    "roast_level_achieved": "",
-    "aroma_cooled": ""
+    "roast_level_achieved": "medium",
+    "aroma_cooled": "slightly smoky"
   },
   "cuppings": []
 }

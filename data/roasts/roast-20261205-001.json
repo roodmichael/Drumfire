@@ -44,7 +44,7 @@
     "initial_temp_c": 215,
     "initial_airflow": null,
     "initial_drum_speed": null,
-    "ambient_temp_f": null,
+    "ambient_temp_f": 68,
     "humidity_notes": ""
   },
   "adjustments": [],

@@ -1,7 +1,7 @@
 {
   "id": "roast-20261205-002",
   "date": "2026-12-05",
-  "status": "in_progress",
+  "status": "roasted",
   "bean_id": "bean-002",
   "bean_snapshot": {
     "id": "bean-002",
@@ -69,19 +69,19 @@
     "first_crack_onset_s": null,
     "first_crack_end_s": 990,
     "second_crack_onset_s": null,
-    "drop_s": null,
-    "total_time_s": null,
-    "development_time_s": null,
-    "development_time_ratio": null
+    "drop_s": 1080,
+    "total_time_s": 1080,
+    "development_time_s": 90,
+    "development_time_ratio": 0.083
   },
   "sensory": {
     "aroma_drying": "wet bread smell at 5:48 elapsed (13.2 left)",
     "aroma_maillard": "nutty smell at 7:00 (12:00 left); caramelizing smell at 10:00 (9:00 left)",
-    "aroma_development": "",
+    "aroma_development": "just started to smoke a bit at drop",
     "color_at_yellowing": "peanut color at 5:48 elapsed (13.2 left); full yellow at 7:00 (12:00 left); light cinnamon at 10:00 (9:00 left)",
     "color_at_drop": "",
     "crack_character": "FC end at 2.5 left (16:30 elapsed); earlier 3.5 reading was corrected by user; onset not reliably reported",
-    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed. Back-to-back roast right after roast-20261205-001: log roaster display temp at charge. | Roast started (user reported 'Start'); charged at 215C display (confirmed by user)."
+    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed. Back-to-back roast right after roast-20261205-001: log roaster display temp at charge. | Roast started (user reported 'Start'); charged at 215C display (confirmed by user). | Dropped at 1:00 left (18:00 elapsed), 90s after FC end (corrected end at 2.5 left); 30s short of the planned 120s because it just started to smoke."
   },
   "post_roast": {
     "roasted_weight_g": null,

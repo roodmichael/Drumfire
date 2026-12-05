@@ -47,7 +47,15 @@
     "ambient_temp_f": 68,
     "humidity_notes": ""
   },
-  "adjustments": [],
+  "adjustments": [
+    {
+      "elapsed_s": 420,
+      "temp_c": 225,
+      "airflow": null,
+      "drum_speed": null,
+      "reason": "full yellow at 7:00 (12:00 left), nutty smell; on the clock trigger"
+    }
+  ],
   "green_weight_g": 246.3,
   "timeline": {
     "yellowing_s": 420,

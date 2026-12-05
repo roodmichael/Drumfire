@@ -38,8 +38,8 @@
   },
   "intent": "medium-light roast - test the 150s development window planned twice but never executed, to clear the recurring astringency on Durato Bombe",
   "previous_roast_id": "roast-20260918-001",
-  "variable_changed": "Applied previous roast's next_adjustment: clock-triggered steps (215->225C at 7:00, 225->235C at 10:00), no reduction at FC onset, and a physical timer at FC end: drop at +150s. Charge only when the display reads 215C; log ambient temp; lid open.",
-  "hypothesis": "Dropping 150s after first crack ends on a roast that holds the clock steps (total ~16-17 min) gives a DTR near 0.14, clears the astringency from roast-20260822-001 and roast-20260918-001, and keeps the chocolate/stone fruit character at ~13-14% weight loss, medium-light.",
+  "variable_changed": "Applied previous roast's next_adjustment: clock-triggered steps (215->225C at 7:00, 225->235C at 10:00), no reduction at FC onset, and a physical timer at FC end: drop at +150s. Charge only when the display reads 215C; log ambient temp; lid closed (user's choice; changed from the originally planned open lid, so lid is a second variable this roast).",
+  "hypothesis": "Dropping 150s after first crack ends on a roast that holds the clock steps (total ~16-17 min) gives a DTR near 0.14, clears the astringency from roast-20260822-001 and roast-20260918-001, and keeps the chocolate/stone fruit character at ~13-14% weight loss, medium-light. Lid closed adds heat: watch for a darker roast and smoke versus earlier open-lid Durato roasts.",
   "settings": {
     "initial_temp_c": 215,
     "initial_airflow": null,
@@ -48,7 +48,7 @@
     "humidity_notes": ""
   },
   "adjustments": [],
-  "green_weight_g": 220,
+  "green_weight_g": 221.45,
   "timeline": {
     "yellowing_s": null,
     "first_crack_onset_s": null,
@@ -66,7 +66,7 @@
     "color_at_yellowing": "",
     "color_at_drop": "",
     "crack_character": "",
-    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid open. Charge only at 215C display; log roaster display temp and ambient temp at charge."
+    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed (user's choice). Charge only at 215C display; log roaster display temp and ambient temp at charge."
   },
   "post_roast": {
     "roasted_weight_g": null,

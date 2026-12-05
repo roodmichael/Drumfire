@@ -1,0 +1,79 @@
+{
+  "id": "roast-20261205-001",
+  "date": "2026-12-05",
+  "status": "in_progress",
+  "bean_id": "bean-002",
+  "bean_snapshot": {
+    "id": "bean-002",
+    "name": "Durato Bombe",
+    "origin_country": "Ethiopia",
+    "origin_region": "Sidamo",
+    "farm_producer": "",
+    "variety": "Heirloom",
+    "altitude_masl": 2100,
+    "processing": "natural",
+    "supplier": "Coffee Bean Corral",
+    "lot_number": "",
+    "harvest_year": 2026,
+    "purchase_date": "2026-09-01",
+    "notes": "Altitude range 2050–2150 masl"
+  },
+  "roaster_id": "roaster-001",
+  "roaster_snapshot": {
+    "id": "roaster-001",
+    "name": "GeneCafe CB-101",
+    "manufacturer": "GeneCafe",
+    "model": "CB-101",
+    "type": "drum",
+    "capacity_min_g": null,
+    "capacity_max_g": 250,
+    "controls": {
+      "temperature": true,
+      "airflow": false,
+      "drum_speed": false,
+      "timer": true
+    },
+    "temperature_display": "air temperature, not bean temp",
+    "notes": ""
+  },
+  "intent": "medium-light roast - test the 150s development window planned twice but never executed, to clear the recurring astringency on Durato Bombe",
+  "previous_roast_id": "roast-20260918-001",
+  "variable_changed": "Applied previous roast's next_adjustment: clock-triggered steps (215->225C at 7:00, 225->235C at 10:00), no reduction at FC onset, and a physical timer at FC end: drop at +150s. Charge only when the display reads 215C; log ambient temp; lid open.",
+  "hypothesis": "Dropping 150s after first crack ends on a roast that holds the clock steps (total ~16-17 min) gives a DTR near 0.14, clears the astringency from roast-20260822-001 and roast-20260918-001, and keeps the chocolate/stone fruit character at ~13-14% weight loss, medium-light.",
+  "settings": {
+    "initial_temp_c": 215,
+    "initial_airflow": null,
+    "initial_drum_speed": null,
+    "ambient_temp_f": null,
+    "humidity_notes": ""
+  },
+  "adjustments": [],
+  "green_weight_g": 220,
+  "timeline": {
+    "yellowing_s": null,
+    "first_crack_onset_s": null,
+    "first_crack_end_s": null,
+    "second_crack_onset_s": null,
+    "drop_s": null,
+    "total_time_s": null,
+    "development_time_s": null,
+    "development_time_ratio": null
+  },
+  "sensory": {
+    "aroma_drying": "",
+    "aroma_maillard": "",
+    "aroma_development": "",
+    "color_at_yellowing": "",
+    "color_at_drop": "",
+    "crack_character": "",
+    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid open. Charge only at 215C display; log roaster display temp and ambient temp at charge."
+  },
+  "post_roast": {
+    "roasted_weight_g": null,
+    "weight_loss_pct": null,
+    "target_roast_level": "medium-light",
+    "roast_level_achieved": "",
+    "aroma_cooled": ""
+  },
+  "cuppings": []
+}

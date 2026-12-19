@@ -54,6 +54,13 @@
       "airflow": null,
       "drum_speed": null,
       "reason": "planned step at 13:30 left (5:30 elapsed); user reported both '13:30' and '13:50' left (5:10 elapsed), exact time to confirm"
+    },
+    {
+      "elapsed_s": 510,
+      "temp_c": 225,
+      "airflow": null,
+      "drum_speed": null,
+      "reason": "planned step at 10:30 left (8:30 elapsed); caramelized toast smell"
     }
   ],
   "green_weight_g": 230.66,

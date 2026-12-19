@@ -77,8 +77,8 @@
   "sensory": {
     "aroma_drying": "light toast smell at 3:00 elapsed (16:00 left)",
     "aroma_maillard": "caramelized toast smell at 7:00 elapsed (12:00 left)",
-    "aroma_development": "",
-    "color_at_yellowing": "",
+    "aroma_development": "smells like maybe a medium roast at 15:30 elapsed (3.5 left)",
+    "color_at_yellowing": "dark brown, like a medium roast, at 15:30 elapsed (3.5 left)",
     "color_at_drop": "",
     "crack_character": "first crack not clearly heard by 14:30 elapsed (4.5 left); user unsure it happened (decaf, quiet cracks)",
     "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed (user's choice). Target medium-dark for Americano. Decaf: first crack may be quiet and second crack may come early; use clock and aroma. Log roaster display temp at charge and ambient temp. | Charged at 205C display (confirmed by user); roast started."

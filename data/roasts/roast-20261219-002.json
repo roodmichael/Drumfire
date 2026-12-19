@@ -1,0 +1,79 @@
+{
+  "id": "roast-20261219-002",
+  "date": "2026-12-19",
+  "status": "in_progress",
+  "bean_id": "bean-006",
+  "bean_snapshot": {
+    "id": "bean-006",
+    "name": "CBC Blend Decaf Morning Glory",
+    "origin_country": "",
+    "origin_region": "",
+    "farm_producer": "",
+    "variety": "",
+    "altitude_masl": null,
+    "processing": "other",
+    "supplier": "Coffee Bean Corral",
+    "lot_number": "",
+    "harvest_year": null,
+    "purchase_date": "",
+    "notes": "Decaffeinated blend; origin, variety, altitude and process not specified."
+  },
+  "roaster_id": "roaster-001",
+  "roaster_snapshot": {
+    "id": "roaster-001",
+    "name": "GeneCafe CB-101",
+    "manufacturer": "GeneCafe",
+    "model": "CB-101",
+    "type": "drum",
+    "capacity_min_g": null,
+    "capacity_max_g": 250,
+    "controls": {
+      "temperature": true,
+      "airflow": false,
+      "drum_speed": false,
+      "timer": true
+    },
+    "temperature_display": "air temperature, not bean temp",
+    "notes": ""
+  },
+  "intent": "medium-dark roast for Americano - second roast of CBC Blend Decaf Morning Glory: fix the low weight loss (12.2%) of roast-20261219-001 with more heat",
+  "previous_roast_id": "roast-20261219-001",
+  "variable_changed": "Heat: +10C on every temperature vs roast-20261219-001 (charge 215C vs 205C; 225C vs 215C at 5:30 elapsed; 235C vs 225C at 8:30 elapsed). Same timing, lid closed. Drop by clock and senses at ~15:30-16:00 elapsed or at second-crack snaps, smoke or oil, aiming for 18-20% weight loss (cheatsheet medium-dark).",
+  "hypothesis": "Running the same timing 10C hotter gets the roast to a clear first crack and cuts total time to ~15-16 min, landing near 18% weight loss at a true medium-dark (roast-20261219-001 looked medium-dark but lost only 12.2%). Risks: decaf scorch/tipping, smoke with the closed lid, overshoot.",
+  "settings": {
+    "initial_temp_c": 215,
+    "initial_airflow": null,
+    "initial_drum_speed": null,
+    "ambient_temp_f": null,
+    "humidity_notes": ""
+  },
+  "adjustments": [],
+  "green_weight_g": 230.58,
+  "timeline": {
+    "yellowing_s": null,
+    "first_crack_onset_s": null,
+    "first_crack_end_s": null,
+    "second_crack_onset_s": null,
+    "drop_s": null,
+    "total_time_s": null,
+    "development_time_s": null,
+    "development_time_ratio": null
+  },
+  "sensory": {
+    "aroma_drying": "",
+    "aroma_maillard": "",
+    "aroma_development": "",
+    "color_at_yellowing": "",
+    "color_at_drop": "",
+    "crack_character": "",
+    "observations": "Roaster timer assumed 19 min countdown (user did not re-confirm); times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed. Cooled-roaster start: charge at 215C display; log reading and ambient temp. Consider cracking the lid around 8:00-6:00 left to listen for first crack."
+  },
+  "post_roast": {
+    "roasted_weight_g": null,
+    "weight_loss_pct": null,
+    "target_roast_level": "medium-dark",
+    "roast_level_achieved": "",
+    "aroma_cooled": ""
+  },
+  "cuppings": []
+}

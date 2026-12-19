@@ -1,7 +1,7 @@
 {
   "id": "roast-20261219-001",
   "date": "2026-12-19",
-  "status": "in_progress",
+  "status": "roasted",
   "bean_id": "bean-006",
   "bean_snapshot": {
     "id": "bean-006",
@@ -69,8 +69,8 @@
     "first_crack_onset_s": null,
     "first_crack_end_s": null,
     "second_crack_onset_s": null,
-    "drop_s": null,
-    "total_time_s": null,
+    "drop_s": 1020,
+    "total_time_s": 1020,
     "development_time_s": null,
     "development_time_ratio": null
   },
@@ -79,9 +79,9 @@
     "aroma_maillard": "caramelized toast smell at 7:00 elapsed (12:00 left)",
     "aroma_development": "smells like maybe a medium roast at 15:30 elapsed (3.5 left)",
     "color_at_yellowing": "dark brown, like a medium roast, at 15:30 elapsed (3.5 left)",
-    "color_at_drop": "",
+    "color_at_drop": "very dark brown, no oil",
     "crack_character": "first crack not clearly heard by 14:30 elapsed (4.5 left); user unsure it happened (decaf, quiet cracks)",
-    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed (user's choice). Target medium-dark for Americano. Decaf: first crack may be quiet and second crack may come early; use clock and aroma. Log roaster display temp at charge and ambient temp. | Charged at 205C display (confirmed by user); roast started. | At 3.5 left (15:30 elapsed) beans looked medium; user chose to run until about 2.0 left (17:00 elapsed) for a darker roast, past the suggested 2:45-3:00 left drop."
+    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed (user's choice). Target medium-dark for Americano. Decaf: first crack may be quiet and second crack may come early; use clock and aroma. Log roaster display temp at charge and ambient temp. | Charged at 205C display (confirmed by user); roast started. | At 3.5 left (15:30 elapsed) beans looked medium; user chose to run until about 2.0 left (17:00 elapsed) for a darker roast, past the suggested 2:45-3:00 left drop. | Dropped at 2:00 left (17:00 elapsed). First crack was never clearly identified, so development time and DTR could not be computed."
   },
   "post_roast": {
     "roasted_weight_g": null,

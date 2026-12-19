@@ -1,0 +1,79 @@
+{
+  "id": "roast-20261219-001",
+  "date": "2026-12-19",
+  "status": "in_progress",
+  "bean_id": "bean-006",
+  "bean_snapshot": {
+    "id": "bean-006",
+    "name": "CBC Blend Decaf Morning Glory",
+    "origin_country": "",
+    "origin_region": "",
+    "farm_producer": "",
+    "variety": "",
+    "altitude_masl": null,
+    "processing": "other",
+    "supplier": "Coffee Bean Corral",
+    "lot_number": "",
+    "harvest_year": null,
+    "purchase_date": "",
+    "notes": "Decaffeinated blend; origin, variety, altitude and process not specified."
+  },
+  "roaster_id": "roaster-001",
+  "roaster_snapshot": {
+    "id": "roaster-001",
+    "name": "GeneCafe CB-101",
+    "manufacturer": "GeneCafe",
+    "model": "CB-101",
+    "type": "drum",
+    "capacity_min_g": null,
+    "capacity_max_g": 250,
+    "controls": {
+      "temperature": true,
+      "airflow": false,
+      "drum_speed": false,
+      "timer": true
+    },
+    "temperature_display": "air temperature, not bean temp",
+    "notes": ""
+  },
+  "intent": "medium-light roast - first roast of a new decaf blend, establish a baseline for CBC Blend Decaf Morning Glory using a lower, earlier schedule adapted from Mocabe HG roast-20261030-001 (8/10)",
+  "previous_roast_id": null,
+  "variable_changed": "Baseline for this bean. Adapted from Mocabe 001 for decaf (general roasting knowledge, not from logs): 205C charge (vs 215C), steps 215C at 5:30 and 225C at 8:30 elapsed (vs 225C at 7:00 and 235C at 10:00), no reduction at FC onset, lid closed (user's choice) then opened at FC end, drop 60s after FC end. Cooled-roaster start checked at the charge.",
+  "hypothesis": "A lower, earlier schedule (205C charge, 215C at 5:30, 225C at 8:30, lid closed then opened at FC end, drop 60s after FC end) gives a medium-light, even roast near 12-14% weight loss in ~13-15 min without the scorch decaf is prone to. Risk: the closed lid may push decaf darker and smoky.",
+  "settings": {
+    "initial_temp_c": 205,
+    "initial_airflow": null,
+    "initial_drum_speed": null,
+    "ambient_temp_f": null,
+    "humidity_notes": ""
+  },
+  "adjustments": [],
+  "green_weight_g": 230,
+  "timeline": {
+    "yellowing_s": null,
+    "first_crack_onset_s": null,
+    "first_crack_end_s": null,
+    "second_crack_onset_s": null,
+    "drop_s": null,
+    "total_time_s": null,
+    "development_time_s": null,
+    "development_time_ratio": null
+  },
+  "sensory": {
+    "aroma_drying": "",
+    "aroma_maillard": "",
+    "aroma_development": "",
+    "color_at_yellowing": "",
+    "color_at_drop": "",
+    "crack_character": "",
+    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed (user's choice). Decaf: first crack may be quiet; use clock and aroma. Log roaster display temp at charge and ambient temp."
+  },
+  "post_roast": {
+    "roasted_weight_g": null,
+    "weight_loss_pct": null,
+    "target_roast_level": "medium-light",
+    "roast_level_achieved": "",
+    "aroma_cooled": ""
+  },
+  "cuppings": []
+}

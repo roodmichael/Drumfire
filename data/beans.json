@@ -73,5 +73,20 @@
     "harvest_year": null,
     "purchase_date": "",
     "notes": "HG grade as named by user."
+  },
+  {
+    "id": "bean-006",
+    "name": "CBC Blend Decaf Morning Glory",
+    "origin_country": "",
+    "origin_region": "",
+    "farm_producer": "",
+    "variety": "",
+    "altitude_masl": null,
+    "processing": "other",
+    "supplier": "Coffee Bean Corral",
+    "lot_number": "",
+    "harvest_year": null,
+    "purchase_date": "",
+    "notes": "Decaffeinated blend; origin, variety, altitude and process not specified."
   }
 ]

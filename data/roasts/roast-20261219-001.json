@@ -69,7 +69,7 @@
   },
   "sensory": {
     "aroma_drying": "light toast smell at 3:00 elapsed (16:00 left)",
-    "aroma_maillard": "",
+    "aroma_maillard": "caramelized toast smell at 7:00 elapsed (12:00 left)",
     "aroma_development": "",
     "color_at_yellowing": "",
     "color_at_drop": "",

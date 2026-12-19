@@ -79,15 +79,15 @@
     "aroma_maillard": "sweet caramel smell at 12:00 elapsed (7:00 left)",
     "aroma_development": "no smoke, no acrid smell; definitely a roast smell at drop",
     "color_at_yellowing": "",
-    "color_at_drop": "no oil, no second crack (color not yet described)",
+    "color_at_drop": "medium-dark; no oil, no second crack",
     "crack_character": "no first crack heard by 13:00 elapsed (6:00 left); FC onset at 4:45 left (14:15 elapsed); FC end at 2:00 left (17:00 elapsed), ~165s duration; no second crack, no oil at drop",
     "observations": "Roaster timer assumed 19 min countdown (user did not re-confirm); times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed. Cooled-roaster start: charge at 215C display; log reading and ambient temp. Consider cracking the lid around 8:00-6:00 left to listen for first crack. | Roast 001 will not be cupped before this roast (user's choice), so the 12.2% weight loss diagnosis is untested by cup. | Roast started (user reported 'Started'); charge display temp not stated. | Dropped at 0:00 left (19:00 elapsed), 120s after FC end (30s past the suggested 0:30 left drop). Machine display read 222C at drop (setpoint 235C; display is air temperature)."
   },
   "post_roast": {
-    "roasted_weight_g": null,
-    "weight_loss_pct": null,
+    "roasted_weight_g": 200.7,
+    "weight_loss_pct": 13.1,
     "target_roast_level": "medium-dark",
-    "roast_level_achieved": "",
+    "roast_level_achieved": "medium-dark",
     "aroma_cooled": ""
   },
   "cuppings": []

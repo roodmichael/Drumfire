@@ -49,11 +49,11 @@
   },
   "adjustments": [
     {
-      "elapsed_s": null,
+      "elapsed_s": 330,
       "temp_c": 215,
       "airflow": null,
       "drum_speed": null,
-      "reason": "planned step at 13:30 left (5:30 elapsed); user reported both '13:30' and '13:50' left (5:10 elapsed), exact time to confirm"
+      "reason": "planned step at 13:30 left (5:30 elapsed), confirmed by user"
     },
     {
       "elapsed_s": 510,
@@ -77,7 +77,7 @@
   "sensory": {
     "aroma_drying": "light toast smell at 3:00 elapsed (16:00 left)",
     "aroma_maillard": "caramelized toast smell at 7:00 elapsed (12:00 left)",
-    "aroma_development": "smells like maybe a medium roast at 15:30 elapsed (3.5 left)",
+    "aroma_development": "smells like maybe a medium roast at 15:30 elapsed (3.5 left); no smoke",
     "color_at_yellowing": "dark brown, like a medium roast, at 15:30 elapsed (3.5 left)",
     "color_at_drop": "very dark brown, no oil",
     "crack_character": "first crack not clearly heard by 14:30 elapsed (4.5 left); user unsure it happened (decaf, quiet cracks)",

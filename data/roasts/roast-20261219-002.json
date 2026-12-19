@@ -54,6 +54,13 @@
       "airflow": null,
       "drum_speed": null,
       "reason": "planned step at 13:30 left (5:30 elapsed)"
+    },
+    {
+      "elapsed_s": 510,
+      "temp_c": 235,
+      "airflow": null,
+      "drum_speed": null,
+      "reason": "planned step at 10:30 left (8:30 elapsed)"
     }
   ],
   "green_weight_g": 231.07,

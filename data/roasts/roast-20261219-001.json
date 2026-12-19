@@ -47,7 +47,15 @@
     "ambient_temp_f": 70,
     "humidity_notes": ""
   },
-  "adjustments": [],
+  "adjustments": [
+    {
+      "elapsed_s": null,
+      "temp_c": 215,
+      "airflow": null,
+      "drum_speed": null,
+      "reason": "planned step at 13:30 left (5:30 elapsed); user reported both '13:30' and '13:50' left (5:10 elapsed), exact time to confirm"
+    }
+  ],
   "green_weight_g": 230.66,
   "timeline": {
     "yellowing_s": null,

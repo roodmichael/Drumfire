@@ -66,7 +66,7 @@
     "color_at_yellowing": "",
     "color_at_drop": "",
     "crack_character": "",
-    "observations": "Roaster timer assumed 19 min countdown (user did not re-confirm); times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed. Cooled-roaster start: charge at 215C display; log reading and ambient temp. Consider cracking the lid around 8:00-6:00 left to listen for first crack."
+    "observations": "Roaster timer assumed 19 min countdown (user did not re-confirm); times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed. Cooled-roaster start: charge at 215C display; log reading and ambient temp. Consider cracking the lid around 8:00-6:00 left to listen for first crack. | Roast 001 will not be cupped before this roast (user's choice), so the 12.2% weight loss diagnosis is untested by cup."
   },
   "post_roast": {
     "roasted_weight_g": null,

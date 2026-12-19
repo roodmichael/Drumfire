@@ -67,7 +67,7 @@
   "timeline": {
     "yellowing_s": null,
     "first_crack_onset_s": 855,
-    "first_crack_end_s": null,
+    "first_crack_end_s": 1020,
     "second_crack_onset_s": null,
     "drop_s": null,
     "total_time_s": null,
@@ -80,7 +80,7 @@
     "aroma_development": "",
     "color_at_yellowing": "",
     "color_at_drop": "",
-    "crack_character": "no first crack heard by 13:00 elapsed (6:00 left); FC onset at 4:45 left (14:15 elapsed)",
+    "crack_character": "no first crack heard by 13:00 elapsed (6:00 left); FC onset at 4:45 left (14:15 elapsed); FC end at 2:00 left (17:00 elapsed), ~165s duration",
     "observations": "Roaster timer assumed 19 min countdown (user did not re-confirm); times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed. Cooled-roaster start: charge at 215C display; log reading and ambient temp. Consider cracking the lid around 8:00-6:00 left to listen for first crack. | Roast 001 will not be cupped before this roast (user's choice), so the 12.2% weight loss diagnosis is untested by cup. | Roast started (user reported 'Started'); charge display temp not stated."
   },
   "post_roast": {

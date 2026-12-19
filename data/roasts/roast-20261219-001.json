@@ -36,10 +36,10 @@
     "temperature_display": "air temperature, not bean temp",
     "notes": ""
   },
-  "intent": "medium-light roast - first roast of a new decaf blend, establish a baseline for CBC Blend Decaf Morning Glory using a lower, earlier schedule adapted from Mocabe HG roast-20261030-001 (8/10)",
+  "intent": "medium-dark roast for Americano - first roast of a new decaf blend, establish a baseline for CBC Blend Decaf Morning Glory, schedule adapted from Mocabe HG roast-20261030-001 with more development for a darker level",
   "previous_roast_id": null,
-  "variable_changed": "Baseline for this bean. Adapted from Mocabe 001 for decaf (general roasting knowledge, not from logs): 205C charge (vs 215C), steps 215C at 5:30 and 225C at 8:30 elapsed (vs 225C at 7:00 and 235C at 10:00), no reduction at FC onset, lid closed (user's choice) then opened at FC end, drop 60s after FC end. Cooled-roaster start checked at the charge.",
-  "hypothesis": "A lower, earlier schedule (205C charge, 215C at 5:30, 225C at 8:30, lid closed then opened at FC end, drop 60s after FC end) gives a medium-light, even roast near 12-14% weight loss in ~13-15 min without the scorch decaf is prone to. Risk: the closed lid may push decaf darker and smoky.",
+  "variable_changed": "Baseline for this bean. Adapted for decaf (general roasting knowledge, not from logs): 205C charge (vs 215C), steps 215C at 5:30 and 225C at 8:30 elapsed (vs 225C at 7:00 and 235C at 10:00), no reduction at FC onset, lid closed (user's choice). Medium-dark for Americano: drop 120s after FC end, or at the first second-crack snaps, whichever comes first (user's earlier closed-lid roasts reached medium-dark at ~120s).",
+  "hypothesis": "A lower, earlier schedule (205C charge, 215C at 5:30, 225C at 8:30, lid closed) with a drop 120s after FC end or at first second crack gives a medium-dark roast near 15-17% weight loss in ~14-16 min that stays smooth enough for Americano. Risk: decaf scorches and overshoots easily; closed lid adds smoke (La Laja 002, medium-dark with closed lid at 120s, cupped smoky/acrid 6/10).",
   "settings": {
     "initial_temp_c": 205,
     "initial_airflow": null,
@@ -66,12 +66,12 @@
     "color_at_yellowing": "",
     "color_at_drop": "",
     "crack_character": "",
-    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed (user's choice). Decaf: first crack may be quiet; use clock and aroma. Log roaster display temp at charge and ambient temp."
+    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed (user's choice). Target medium-dark for Americano. Decaf: first crack may be quiet and second crack may come early; use clock and aroma. Log roaster display temp at charge and ambient temp."
   },
   "post_roast": {
     "roasted_weight_g": null,
     "weight_loss_pct": null,
-    "target_roast_level": "medium-light",
+    "target_roast_level": "medium-dark",
     "roast_level_achieved": "",
     "aroma_cooled": ""
   },

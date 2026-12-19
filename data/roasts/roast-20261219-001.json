@@ -81,11 +81,11 @@
     "color_at_yellowing": "dark brown, like a medium roast, at 15:30 elapsed (3.5 left)",
     "color_at_drop": "very dark brown, no oil",
     "crack_character": "first crack not clearly heard by 14:30 elapsed (4.5 left); user unsure it happened (decaf, quiet cracks)",
-    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed (user's choice). Target medium-dark for Americano. Decaf: first crack may be quiet and second crack may come early; use clock and aroma. Log roaster display temp at charge and ambient temp. | Charged at 205C display (confirmed by user); roast started. | At 3.5 left (15:30 elapsed) beans looked medium; user chose to run until about 2.0 left (17:00 elapsed) for a darker roast, past the suggested 2:45-3:00 left drop. | Dropped at 2:00 left (17:00 elapsed). First crack was never clearly identified, so development time and DTR could not be computed."
+    "observations": "Roaster timer is a 19 min countdown; times reported as minutes remaining, converted to elapsed (19:00 - remaining). Lid closed (user's choice). Target medium-dark for Americano. Decaf: first crack may be quiet and second crack may come early; use clock and aroma. Log roaster display temp at charge and ambient temp. | Charged at 205C display (confirmed by user); roast started. | At 3.5 left (15:30 elapsed) beans looked medium; user chose to run until about 2.0 left (17:00 elapsed) for a darker roast, past the suggested 2:45-3:00 left drop. | Dropped at 2:00 left (17:00 elapsed). First crack was never clearly identified, so development time and DTR could not be computed. | Cooling: 5 min in the roaster cooling cycle, then strainer for another ~10 min before weighing. Weight loss 12.2% is low for a very dark brown / medium-dark look (expected 15-17%); decaf starts brown, so color overstates roast level."
   },
   "post_roast": {
-    "roasted_weight_g": null,
-    "weight_loss_pct": null,
+    "roasted_weight_g": 202.53,
+    "weight_loss_pct": 12.2,
     "target_roast_level": "medium-dark",
     "roast_level_achieved": "",
     "aroma_cooled": ""
